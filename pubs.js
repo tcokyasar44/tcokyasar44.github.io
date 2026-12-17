@@ -72,8 +72,8 @@
   }
   if (box) box.addEventListener('input', apply);
   if (affSel) affSel.addEventListener('change', apply);
-  // Run after site.js has filled in the section counts, so a filter from the URL (?aff=...) sticks.
+  // Run after site.js has filled in the section counts (its first 500 ms tick), so a filter from the URL (?aff=...) sticks.
   function initial() { if ((box && box.value) || (affSel && affSel.value)) apply(); }
-  if (document.readyState === 'complete') setTimeout(initial, 0);
-  else window.addEventListener('load', function () { setTimeout(initial, 0); });
+  if (document.readyState === 'complete') setTimeout(initial, 800);
+  else window.addEventListener('load', function () { setTimeout(initial, 800); });
 })();
