@@ -1,0 +1,469 @@
+{
+ "_readme": "Taner's own affiliation(s) as printed on each publication/presentation, keyed by bib key. Codes: tamu=Texas A&M University, anl=Argonne National Laboratory, utk=University of Tennessee, Knoxville, tarsus=Tarsus University, tropt=TrOpt Research and Development. Presentations are inferred from co-authors and dates (UTK before 2020, Argonne 2020 to Aug 2026, Texas A&M and Argonne after). Keys not listed here default to tamu+anl. Edit and re-run push_profile.bat.",
+ "map": {
+  "Cokyasar2026tr": [
+   "tamu",
+   "anl"
+  ],
+  "ismael2026modeling": [
+   "anl"
+  ],
+  "verbas2025a": [
+   "anl"
+  ],
+  "Max2025asdasd": [
+   "anl"
+  ],
+  "Kaleem2025afasfas": [
+   "anl"
+  ],
+  "Hamid2025": [
+   "tropt"
+  ],
+  "Bazarnovi2025ejorsfds": [
+   "anl"
+  ],
+  "joeclems2024afrsf": [
+   "anl"
+  ],
+  "Davatgari2023a": [
+   "anl"
+  ],
+  "Davatgari2023": [
+   "anl"
+  ],
+  "dean2023": [
+   "anl"
+  ],
+  "maxngISTT": [
+   "anl"
+  ],
+  "cokyasar2021optimization": [
+   "anl"
+  ],
+  "cokyasar2021designing": [
+   "anl"
+  ],
+  "cokyasar2020optimal": [
+   "anl"
+  ],
+  "cokyasar2022time": [
+   "anl"
+  ],
+  "subramanyam2022joint": [
+   "anl"
+  ],
+  "cokyasar2022dynamic": [
+   "anl",
+   "tarsus"
+  ],
+  "cokyasar2022additive": [
+   "utk"
+  ],
+  "cokyasar2023comparing": [
+   "anl"
+  ],
+  "cokyasar2019optimization": [
+   "utk"
+  ],
+  "Bassaleh2027IISE": [
+   "tamu",
+   "anl"
+  ],
+  "Dolatabadi2027IISE": [
+   "tamu",
+   "anl"
+  ],
+  "Vakayil2027IISE": [
+   "tamu",
+   "anl"
+  ],
+  "WuYifan2027IISE": [
+   "tamu",
+   "anl"
+  ],
+  "Bhidya2027IISE": [
+   "tamu",
+   "anl"
+  ],
+  "Bhidya2027MoMo": [
+   "tamu",
+   "anl"
+  ],
+  "WuYifan2027MoMo": [
+   "tamu",
+   "anl"
+  ],
+  "WuYifan2027TRB": [
+   "anl"
+  ],
+  "Ismael2027TRB": [
+   "anl"
+  ],
+  "Kaleem2027TRB": [
+   "anl"
+  ],
+  "Bhidya2027CASPT": [
+   "tamu",
+   "anl"
+  ],
+  "Ng2027CASPT": [
+   "tamu",
+   "anl"
+  ],
+  "Verbas2026E2C": [
+   "anl"
+  ],
+  "Najjar2026TRE": [
+   "tamu",
+   "anl"
+  ],
+  "Gui2026APEN": [
+   "tamu",
+   "anl"
+  ],
+  "Ismael2026TRE": [
+   "tamu",
+   "anl"
+  ],
+  "Cokyasar2026eee": [
+   "tamu",
+   "anl"
+  ],
+  "Cokyasar2026JOI": [
+   "tamu",
+   "anl"
+  ],
+  "Najjar2026": [
+   "anl"
+  ],
+  "verbas2025b": [
+   "anl"
+  ],
+  "max_and_meredith": [
+   "anl"
+  ],
+  "joe2025abcd": [
+   "anl"
+  ],
+  "joe2025abc": [
+   "anl"
+  ],
+  "bazar2025afs": [
+   "tamu",
+   "anl"
+  ],
+  "Vakayil2023": [
+   "anl"
+  ],
+  "acosta2026agent": [
+   "anl"
+  ],
+  "bazarnovi2025optimizingant": [
+   "anl"
+  ],
+  "Cokyasar2025EUSPN": [
+   "anl"
+  ],
+  "Davatgari2024a": [
+   "anl"
+  ],
+  "Davatgari2024b": [
+   "anl"
+  ],
+  "cokyasar2023a": [
+   "anl"
+  ],
+  "cokyasar2023b": [
+   "anl"
+  ],
+  "Cokyasar2023c": [
+   "anl"
+  ],
+  "Paul2023": [
+   "anl"
+  ],
+  "cokyasar2021delivery": [
+   "anl"
+  ],
+  "cokyasar2020analyzing": [
+   "anl"
+  ],
+  "cokyasar2019network": [
+   "utk"
+  ],
+  "cokyasar2018project": [
+   "utk"
+  ],
+  "cokyasar2018agent": [
+   "utk"
+  ],
+  "cokyasar2017": [
+   "utk"
+  ],
+  "Najjar2026_poster": [
+   "tamu",
+   "anl"
+  ],
+  "Verbas2026E2C_poster": [
+   "tamu",
+   "anl"
+  ],
+  "Kaleem2027TRB_poster": [
+   "tamu",
+   "anl"
+  ],
+  "Ismael2027TRB_poster": [
+   "tamu",
+   "anl"
+  ],
+  "Cokyasar2027_TRB_poster": [
+   "tamu",
+   "anl"
+  ],
+  "WuYifan2027TRB_poster": [
+   "tamu",
+   "anl"
+  ],
+  "Ahmad2026_INFORMS": [
+   "tamu",
+   "anl"
+  ],
+  "Hamid2026_INFORMS": [
+   "tamu",
+   "anl"
+  ],
+  "abdelrahman_INFORMS_2026": [
+   "tamu",
+   "anl"
+  ],
+  "hajib_INFORMS_2026": [
+   "tamu",
+   "anl"
+  ],
+  "Cokyasar2026IISEpanel": [
+   "anl"
+  ],
+  "bazarnovi_INFORMS_2026": [
+   "tamu",
+   "anl"
+  ],
+  "Kentaro_INFORMS_2026": [
+   "tamu",
+   "anl"
+  ],
+  "Joe_TRB_2026": [
+   "anl"
+  ],
+  "Juan_TRB_2026": [
+   "anl"
+  ],
+  "Bazarnovi_TRB_2026": [
+   "anl"
+  ],
+  "Interlining2026": [
+   "anl"
+  ],
+  "Abdel_Taner2026_TRB": [
+   "anl"
+  ],
+  "Cokyasar2025UIC": [
+   "anl"
+  ],
+  "Bazarnovi2025a": [
+   "anl"
+  ],
+  "verbas2025asdffesf": [
+   "anl"
+  ],
+  "verbas2025bfsdfesf": [
+   "anl"
+  ],
+  "Borlaug2025": [
+   "anl"
+  ],
+  "Paul2025c": [
+   "anl"
+  ],
+  "Max2025a": [
+   "anl"
+  ],
+  "Sahin2025": [
+   "anl"
+  ],
+  "Ismael2025": [
+   "anl"
+  ],
+  "Kaleem2025": [
+   "anl"
+  ],
+  "maxng2024informs2353253": [
+   "anl"
+  ],
+  "maxng2024informs": [
+   "anl"
+  ],
+  "yantao2024its": [
+   "anl"
+  ],
+  "ngmax2024_2": [
+   "anl"
+  ],
+  "bazarnovi2024informs": [
+   "anl"
+  ],
+  "cokyasar2024informss": [
+   "anl"
+  ],
+  "verbas2024informs": [
+   "anl"
+  ],
+  "dean2": [
+   "anl"
+  ],
+  "davat1": [
+   "anl"
+  ],
+  "davat2": [
+   "anl"
+  ],
+  "joeclemson": [
+   "anl"
+  ],
+  "ngmax": [
+   "anl"
+  ],
+  "dean": [
+   "anl"
+  ],
+  "cokyasar2023evsp2": [
+   "anl"
+  ],
+  "cokyasar2023evse432": [
+   "anl"
+  ],
+  "cokyasar2023evse": [
+   "anl"
+  ],
+  "cokyasar2023evse2": [
+   "anl"
+  ],
+  "cokyasar2023bus2": [
+   "anl"
+  ],
+  "cokyasar2023informs": [
+   "anl"
+  ],
+  "vakayil2022a": [
+   "anl"
+  ],
+  "subramanyam2022": [
+   "anl"
+  ],
+  "cokyasarinuf": [
+   "anl"
+  ],
+  "stinsonITSC": [
+   "anl"
+  ],
+  "IISE2021": [
+   "anl"
+  ],
+  "omerverb": [
+   "anl"
+  ],
+  "jeff": [
+   "anl"
+  ],
+  "informs2020": [
+   "anl"
+  ],
+  "informscs": [
+   "utk"
+  ],
+  "informscs2": [
+   "utk"
+  ],
+  "informs2018": [
+   "utk"
+  ],
+  "panda207719": [
+   "anl"
+  ],
+  "panda204476": [
+   "anl"
+  ],
+  "panda204456": [
+   "anl"
+  ],
+  "panda204441": [
+   "anl"
+  ],
+  "panda204320": [
+   "anl"
+  ],
+  "panda204425": [
+   "anl"
+  ],
+  "panda204159": [
+   "anl"
+  ],
+  "panda204158": [
+   "anl"
+  ],
+  "panda201963": [
+   "anl"
+  ],
+  "panda200866": [
+   "anl"
+  ],
+  "panda197154": [
+   "anl"
+  ],
+  "panda196992": [
+   "anl"
+  ],
+  "panda196743": [
+   "anl"
+  ],
+  "panda196733": [
+   "anl"
+  ],
+  "panda196002": [
+   "anl"
+  ],
+  "panda196001": [
+   "anl"
+  ],
+  "panda195998": [
+   "anl"
+  ],
+  "panda195997": [
+   "anl"
+  ],
+  "panda195994": [
+   "anl"
+  ],
+  "panda191195": [
+   "anl"
+  ],
+  "panda191192": [
+   "anl"
+  ],
+  "panda189226": [
+   "anl"
+  ],
+  "panda189191": [
+   "anl"
+  ],
+  "panda189174": [
+   "anl"
+  ],
+  "panda189050": [
+   "anl"
+  ],
+  "panda172927": [
+   "anl"
+  ]
+ }
+}

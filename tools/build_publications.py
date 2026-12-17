@@ -18,6 +18,9 @@ SECTIONS = {  # marker key -> bib file
 }
 ME = "Cokyasar"
 UNDATED = "One day"
+AFF_FILE = Path(__file__).with_name("pub_affiliations.json")  # my affiliation(s) per bib key
+AFF_DEFAULT = ["tamu", "anl"]  # keys not in the file (new entries) are Texas A&M + Argonne
+AFF = {}
 
 
 # ---------------------------------------------------------------- bib parsing
@@ -169,7 +172,8 @@ def entry_html(e, section):
         links.append(f'<a class="link" href="{html.escape(u)}" target="_blank" rel="noopener">{label}</a>')
     raw = html.escape(e["raw"].replace("\r\n", "\n"))
     links.append(f'<details class="bibtex"><summary>bibtex</summary><pre class="well">{raw}</pre></details>')
-    return ('<div class="bibbase_paper"><div class="bibbase_paper_content">'
+    aff = " ".join(AFF.get(e["key"], AFF_DEFAULT))
+    return (f'<div class="bibbase_paper" data-aff="{aff}"><div class="bibbase_paper_content">'
             + "".join(parts) + '<div class="bibbase_paper_links">' + " ".join(links) + "</div></div></div>")
 
 
@@ -202,6 +206,9 @@ def section_html(entries, section):
 
 def main(bib_dir, page):
     bib_dir, page = Path(bib_dir), Path(page)
+    if AFF_FILE.exists():
+        import json
+        AFF.update(json.loads(AFF_FILE.read_text(encoding="utf-8")).get("map", {}))
     doc = page.read_text(encoding="utf-8")
     total = 0
     for key, fname in SECTIONS.items():
