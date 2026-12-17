@@ -2,13 +2,14 @@
  "_readme": "Taner's own affiliation(s) as printed on each publication/presentation, keyed by bib key. Codes: tamu=Texas A&M University, anl=Argonne National Laboratory, utk=University of Tennessee, Knoxville, tarsus=Tarsus University, tropt=TrOpt Research and Development. Presentations are inferred from co-authors and dates (UTK before 2020, Argonne 2020 to Aug 2026, Texas A&M and Argonne after). Keys not listed here default to tamu+anl. Edit and re-run push_profile.bat.",
  "map": {
   "Cokyasar2026tr": [
+   "tamu"
+  ],
+  "ismael2026modeling": [
    "tamu",
    "anl"
   ],
-  "ismael2026modeling": [
-   "anl"
-  ],
   "verbas2025a": [
+   "tamu",
    "anl"
   ],
   "Max2025asdasd": [
@@ -71,8 +72,7 @@
    "anl"
   ],
   "Dolatabadi2027IISE": [
-   "tamu",
-   "anl"
+   "tamu"
   ],
   "Vakayil2027IISE": [
    "tamu",
@@ -95,12 +95,15 @@
    "anl"
   ],
   "WuYifan2027TRB": [
+   "tamu",
    "anl"
   ],
   "Ismael2027TRB": [
+   "tamu",
    "anl"
   ],
   "Kaleem2027TRB": [
+   "tamu",
    "anl"
   ],
   "Bhidya2027CASPT": [
@@ -112,6 +115,7 @@
    "anl"
   ],
   "Verbas2026E2C": [
+   "tamu",
    "anl"
   ],
   "Najjar2026TRE": [
@@ -131,13 +135,14 @@
    "anl"
   ],
   "Cokyasar2026JOI": [
+   "tamu"
+  ],
+  "Najjar2026": [
    "tamu",
    "anl"
   ],
-  "Najjar2026": [
-   "anl"
-  ],
   "verbas2025b": [
+   "tamu",
    "anl"
   ],
   "max_and_meredith": [
