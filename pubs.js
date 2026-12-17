@@ -72,5 +72,8 @@
   }
   if (box) box.addEventListener('input', apply);
   if (affSel) affSel.addEventListener('change', apply);
-  if ((box && box.value) || (affSel && affSel.value)) apply();
+  // Run after site.js has filled in the section counts, so a filter from the URL (?aff=...) sticks.
+  function initial() { if ((box && box.value) || (affSel && affSel.value)) apply(); }
+  if (document.readyState === 'complete') setTimeout(initial, 0);
+  else window.addEventListener('load', function () { setTimeout(initial, 0); });
 })();
