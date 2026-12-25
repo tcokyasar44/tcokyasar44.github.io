@@ -14,6 +14,9 @@ How it works
     anything marked translate="no" stay as they are (papers stay in English).
   * Links are rewritten for the tr/ folder, <html lang="tr">, canonical/og:url point to /tr/,
     hreflang alternates are added, and an EN/TR switch is put in the header of BOTH versions.
+  * Every element with class="en-only" is removed from the Turkish pages before they are translated
+    (English-only items such as the link to the IDIS 450 course materials on the Teaching page).
+    Pages in subfolders such as idis450/ are never copied, so they have no Turkish version.
   * Anything without a translation stays in English and is listed in tools/tr_missing.json
     (exit code 3). Add the Turkish to tr_strings.json and run again.
 
@@ -34,6 +37,7 @@ INLINE = {"a", "abbr", "b", "bdi", "cite", "code", "data", "em", "i", "kbd", "ma
 ATOMIC = {"svg", "img", "br", "wbr", "input"}          # kept whole inside a unit, never translated
 SKIP = {"script", "style", "svg", "pre", "code", "textarea", "template", "math", "noscript", "canvas"}
 SKIP_CLASSES = {"notranslate", "pubs", "bibbase-local"}   # paper lists stay in English
+EN_ONLY = "en-only"                                       # elements with this class are not on the Turkish pages
 ATTRS = ("title", "aria-label", "alt", "placeholder")
 META = {"description", "og:title", "og:description", "twitter:title", "twitter:description"}
 MONTHS = {"January": "Ocak", "February": "Şubat", "March": "Mart", "April": "Nisan", "May": "Mayıs",
@@ -135,6 +139,19 @@ def is_skipped(n):
         if set(cls.split()) & SKIP_CLASSES:
             return True
     return False
+
+
+def drop_en_only(n):
+    """Remove every element with class "en-only" (and the white space before it) from the tree of a Turkish page."""
+    kids = []
+    for k in n.kids:
+        if k.tag is not None and EN_ONLY in (attr(k.start, "class") or "").split():
+            if kids and kids[-1].tag is None and not kids[-1].text.strip():
+                kids.pop()
+            continue
+        drop_en_only(k)
+        kids.append(k)
+    n.kids = kids
 
 
 def inline_only(n):
@@ -361,6 +378,7 @@ def build(site):
             src.write_bytes(en.replace("\n", nl).encode("utf-8"))
         tr.page = name
         root = parse(en)
+        drop_en_only(root)
         tr.attrs(root)
         tr.walk(root)
         doc = root.raw()

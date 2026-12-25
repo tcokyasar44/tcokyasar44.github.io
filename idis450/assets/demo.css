@@ -1,0 +1,47 @@
+/* IDIS 450 interactive demos. The colors are only for the demo area, so the header and footer keep the look of the website. */
+.demo-app { --bg: #fff; --panel: #f7f3f1; --ink: #262626; --muted: #5d5d5d; --line: #ddd2ce; --maroon: #500000; --teal: #0b7a75; --gold: #b07d00; --blue: #1f5f9e; --accent: #500000; --accent-ink: #fff; --good: #2e7d32; --bad: #b3261e; --grid: #e9e2df; --shade: #ead7d3; --card: #fff; color: var(--ink); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .demo-app { --bg: #1b1716; --panel: #272120; --ink: #f1ecea; --muted: #c0b5b1; --line: #4a3f3c; --maroon: #e3a49b; --teal: #6fc9c2; --gold: #e6bb5a; --blue: #8fbdeb; --accent: #8a2a22; --accent-ink: #fff; --good: #7fcb86; --bad: #f0958d; --grid: #3a312f; --shade: #55332f; --card: #221c1b; } }
+:root[data-theme="dark"] .demo-app { --bg: #1b1716; --panel: #272120; --ink: #f1ecea; --muted: #c0b5b1; --line: #4a3f3c; --maroon: #e3a49b; --teal: #6fc9c2; --gold: #e6bb5a; --blue: #8fbdeb; --accent: #8a2a22; --accent-ink: #fff; --good: #7fcb86; --bad: #f0958d; --grid: #3a312f; --shade: #55332f; --card: #221c1b; }
+.demo-app *, .demo-app { box-sizing: border-box; }
+.demo-app h1 { font-size: clamp(1.6rem, 3.2vw, 2.1rem); margin: 0 0 .2em; color: var(--maroon); }
+.demo-app .lead { margin: 0 0 1em; color: var(--muted); max-width: 75ch; }
+.demo-app p { margin: .4em 0 .7em; }
+.dgrid { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 20px; }
+@media (max-width: 940px) { .dgrid { grid-template-columns: 270px minmax(0, 1fr); gap: 16px; } }
+@media (max-width: 760px) { .dgrid { grid-template-columns: minmax(0, 1fr); } }
+.ctl { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+.ctl label { display: block; font-weight: 600; margin: .55em 0 .1em; }
+.ctl label output { float: right; color: var(--maroon); font-variant-numeric: tabular-nums; }
+.demo-app input[type=range] { width: 100%; accent-color: var(--teal); height: 28px; }
+.demo-app select { width: 100%; font: inherit; padding: 6px 8px; border-radius: 6px; border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+.demo-app button.b { font: inherit; font-weight: 600; border: 1px solid var(--accent); background: var(--accent); color: var(--accent-ink); border-radius: 8px; padding: 8px 14px; margin: 8px 6px 0 0; cursor: pointer; }
+.demo-app button.b.alt { background: var(--card); color: var(--maroon); border-color: var(--maroon); }
+.demo-app button.b:hover { filter: brightness(1.12); }
+.demo-app button.b[aria-pressed=true] { background: var(--teal); border-color: var(--teal); color: #fff; }
+.demo-app canvas { display: block; width: 100%; background: var(--card); border: 1px solid var(--line); border-radius: 10px; touch-action: none; }
+.demo-app .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+@media (max-width: 700px) { .demo-app .two { grid-template-columns: minmax(0, 1fr); } }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 10px; margin: 14px 0; }
+.demo-app .tile { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; }
+.ctl .tile { background: var(--card); }
+.demo-app .tile span { display: block; font-size: .86rem; color: var(--muted); }
+.demo-app .tile b { font-size: 1.32rem; font-variant-numeric: tabular-nums; color: var(--ink); }
+.try { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 20px; margin-top: 18px; }
+.try h2 { font: 700 1.05rem var(--sans); margin: .2em 0 .3em; color: var(--maroon); }
+.try ol { margin: .2em 0 .5em; padding-left: 1.3em; }
+.try summary { cursor: pointer; }
+.demo-app .msg { margin-top: 12px; padding: 10px 14px; border-radius: 10px; background: var(--panel); border: 1px solid var(--line); min-height: 46px; }
+.ctl .msg { background: var(--card); }
+.demo-app .msg.good { border-color: var(--good); } .demo-app .msg.bad { border-color: var(--bad); }
+.demo-app table.t { border-collapse: collapse; width: 100%; margin: 8px 0; font-variant-numeric: tabular-nums; }
+.demo-app table.t th, .demo-app table.t td { border: 1px solid var(--line); padding: 5px 9px; text-align: center; }
+.demo-app table.t th { background: var(--panel); }
+.bins { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.bin { border: 2px dashed var(--line); border-radius: 12px; min-height: 190px; padding: 8px; }
+.demo-app .bin h2 { margin: .2em 0 .5em; text-align: center; color: var(--maroon); font: 700 1.05rem var(--sans); }
+.demo-app .chip { display: block; width: 100%; text-align: left; font: inherit; background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; margin: 6px 0; cursor: grab; }
+.demo-app .chip.sel { outline: 3px solid var(--gold); }
+.demo-app .chip.ok { border-color: var(--good); box-shadow: inset 4px 0 0 var(--good); } .demo-app .chip.no { border-color: var(--bad); box-shadow: inset 4px 0 0 var(--bad); }
+@media (max-width: 760px) { .bins { grid-template-columns: 1fr 1fr; } }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.cm { font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, "DejaVu Sans", sans-serif; }
